@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /orders
+Disallow: /checkout
+Disallow: /paywall
+Disallow: /analytics
+Disallow: /signup
+Disallow: /login
+Disallow: /email-preview
+Disallow: /lovable/
+
+Sitemap: https://hirebest.online/sitemap.xml
